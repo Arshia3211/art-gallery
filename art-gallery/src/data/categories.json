@@ -1,0 +1,9 @@
+[
+  { "id": "all", "label": "All Works" },
+  { "id": "Digital", "label": "Digital" },
+  { "id": "Abstract", "label": "Abstract" },
+  { "id": "Nature", "label": "Nature" },
+  { "id": "Sci-Fi", "label": "Sci-Fi" },
+  { "id": "Modern", "label": "Modern" },
+  { "id": "Fantasy", "label": "Fantasy" }
+]

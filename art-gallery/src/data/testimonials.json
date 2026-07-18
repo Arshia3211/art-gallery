@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Eleanor Voss", "role": "Collector", "photo": "https://i.pravatar.cc/150?img=5", "review": "LUMEN is the first digital gallery that made me forget I was staring at a screen. The exhibition room is spellbinding.", "rating": 5 },
+  { "id": 2, "name": "Marcus Webb", "role": "Curator, Ashfield Institute", "photo": "https://i.pravatar.cc/150?img=8", "review": "A remarkably tactile way to browse art online. The transitions feel considered rather than decorative.", "rating": 5 },
+  { "id": 3, "name": "Naomi Ilić", "role": "Artist", "photo": "https://i.pravatar.cc/150?img=9", "review": "My work has never had a home this beautiful. It feels like walking through a real gallery at midnight.", "rating": 4 },
+  { "id": 4, "name": "Dev Patel", "role": "Design Director", "photo": "https://i.pravatar.cc/150?img=12", "review": "Every micro-interaction earns its place. This is what 'premium' actually looks like on the web.", "rating": 5 }
+]

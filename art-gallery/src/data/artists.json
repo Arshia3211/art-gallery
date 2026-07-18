@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Mira Solane", "country": "France", "avatar": "https://i.pravatar.cc/200?img=32", "bio": "Explores colour theory through the lens of digital decay and analogue film grain.", "artworks": 24 },
+  { "id": 2, "name": "Kaito Reyes", "country": "Japan", "avatar": "https://i.pravatar.cc/200?img=15", "bio": "Sculpts speculative futures from salvaged electronics and neon light.", "artworks": 31 },
+  { "id": 3, "name": "Amara Cole", "country": "Kenya", "avatar": "https://i.pravatar.cc/200?img=47", "bio": "Paints the natural world as it changes — one slow, quiet season at a time.", "artworks": 18 },
+  { "id": 4, "name": "Théo Laurent", "country": "Belgium", "avatar": "https://i.pravatar.cc/200?img=11", "bio": "Interrogates power and transparency through architectural portraiture.", "artworks": 22 },
+  { "id": 5, "name": "Ingrid Solberg", "country": "Norway", "avatar": "https://i.pravatar.cc/200?img=45", "bio": "Builds invented mythologies rooted in Nordic folklore and migration.", "artworks": 27 },
+  { "id": 6, "name": "Priya Nandan", "country": "India", "avatar": "https://i.pravatar.cc/200?img=26", "bio": "Generative artist translating environmental data into living compositions.", "artworks": 35 }
+]

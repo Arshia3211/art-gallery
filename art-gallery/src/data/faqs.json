@@ -1,0 +1,7 @@
+[
+  { "id": 1, "question": "Is LUMEN a physical or digital gallery?", "answer": "LUMEN is a fully digital gallery — a curated 3D space where you can browse, rotate, and inspect artworks from anywhere in the world." },
+  { "id": 2, "question": "Can I purchase artworks directly through the site?", "answer": "This preview build focuses on the browsing experience. Acquisition enquiries can be routed through an artist's profile in a future release." },
+  { "id": 3, "question": "How often is the collection updated?", "answer": "New pieces are rotated into the Featured Artworks section monthly, alongside seasonal additions to the 3D exhibition room." },
+  { "id": 4, "question": "Does the 3D room work on mobile devices?", "answer": "Yes — the exhibition room is fully touch-enabled, though we recommend a larger screen for the most immersive experience." },
+  { "id": 5, "question": "Who are the artists featured on LUMEN?", "answer": "A rotating collective of emerging and established artists across digital, abstract, and figurative disciplines from around the world." }
+]
